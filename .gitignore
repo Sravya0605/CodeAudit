@@ -1,0 +1,4 @@
+/codeaudit
+*.codeaudit.json
+*.test
+/testdata/

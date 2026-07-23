@@ -1,0 +1,13 @@
+rule: Example_Suspicious_LOLBins
+condition: any
+strings:
+- "certutil -urlcache"
+- "bitsadmin /transfer"
+- "mshta http"
+- "regsvr32 /s /n /u /i:http"
+
+rule: Example_Requires_Both_Markers
+condition: all
+strings:
+- "AutoOpen"
+- "Shell("
